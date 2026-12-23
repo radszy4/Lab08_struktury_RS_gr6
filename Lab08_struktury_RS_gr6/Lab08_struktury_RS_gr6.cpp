@@ -31,7 +31,6 @@ struct Ksiazka {
 	int strony = 0;
 };
 
-
 int main() {
 	////Zad 1.
 	//Zad1 punkt = { 2, 6 };
@@ -64,14 +63,17 @@ int main() {
 	//	cout << endl;
 	//}
 
-	// Zad 4. wprowadzanie i wyswietlanie wartosci obiektow struktury bez pêtli!
-	Ksiazka pozycja1, pozycja2;
-	pozycja1 = { "Studio d, A1", "Nowak", 2014, 320 };
-	pozycja2 = { "Studio d, A2", "Wozniak", 2019, 243 };
-	cout << "Dane pierwszej pozycji: " << endl;
-	cout << pozycja1.tytul << " " << pozycja1.autor << " " << pozycja1.rok << " " << pozycja1.strony << endl;
-	cout << "Dane drugiej pozycji: " << endl;
-	cout << pozycja2.tytul << " " << pozycja2.autor << " " << pozycja2.rok << " " << pozycja2.strony << endl;
+	//// Zad 4. wprowadzanie i wyswietlanie wartosci obiektow struktury bez pêtli!
+	//Ksiazka pozycja1, pozycja2;
+	//pozycja1 = { "Studio d, A1", "Nowak", 2014, 320 };
+	//pozycja2 = { "Studio d, A2", "Wozniak", 2019, 243 };
+	//cout << "Dane pierwszej pozycji: " << endl;
+	//cout << pozycja1.tytul << " " << pozycja1.autor << " " << pozycja1.rok << " " << pozycja1.strony << endl;
+	//cout << "Dane drugiej pozycji: " << endl;
+	//cout << pozycja2.tytul << " " << pozycja2.autor << " " << pozycja2.rok << " " << pozycja2.strony << endl;
+
+	// Zad 5. wprowadzanie i wyswietlanie danych z obiektu struktury W PETLI
+
 
 	return 0;
 } // koniec main
